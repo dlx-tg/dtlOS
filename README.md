@@ -1,19 +1,15 @@
 # DTLOS
 
-DTLOS 0.1 Beta RC6 is an amd64 desktop Linux image based on Debian 13, with Xfce and the Calamares graphical installer.
+DTLOS is an amd64 desktop Linux image based on Debian 13, with Xfce and the Calamares graphical installer.
 
-## RC6 status
+## Private RC7 preview
 
-RC6 is a private VM-only beta. The exact image was tested in a cloud UEFI VM: live desktop, installation to a blank virtual disk, and login with the ISO disconnected. The Afterglow icon theme stayed active after installation. Physical hardware and online upgrade testing are not verified for this image.
+[Download RC7](https://github.com/dlx-tg/dtlOS/releases/tag/v0.1-beta-rc7) for the ISO, SHA-256 checksum, and VMware guide.
 
-## Test safely
+RC7 reaches the live desktop and opens Calamares in both legacy BIOS and UEFI cloud VMs. Installation and reboot from the virtual disk are still being verified. This is a private VM-only pre-release.
 
-Use a new UEFI VM and a blank virtual disk. Leave Secure Boot off. The installer erases the selected disk. Keep your regular disks disconnected from the VM.
-
-## Downloads
-
-Download the verified ISO, SHA-256 checksum, and VMware guide from the [private RC6 pre-release](https://github.com/dlx-tg/dtlOS/releases/tag/v0.1-beta-rc6).
+Use a new VM and a blank virtual disk. Leave Secure Boot off for UEFI. The installer erases the selected disk; disconnect any disks you want to keep. Keep the same firmware mode for the first reboot.
 
 ## Licensing
 
-The project maintainer selected MIT for original DTLOS code and artwork. Debian and other third-party components keep their own licenses and notices.
+Original DTLOS code and artwork use [MIT](LICENSE). Debian and other third-party components keep their own licenses and notices.
