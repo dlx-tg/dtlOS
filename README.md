@@ -4,7 +4,7 @@ DTLOS is an amd64 desktop Linux image based on Debian 13, with Xfce and the Cala
 
 ## Private RC7 preview
 
-[Download RC7](https://github.com/dlx-tg/dtlOS/releases/tag/v0.1-beta-rc7) for the ISO, SHA-256 checksum, and VMware guide.
+[Download RC7](https://github.com/dlx-tg/dtlOS/releases/tag/v0.1-beta-rc7) for `dltos.iso` and its SHA-256 checksum.
 
 RC7 reaches the live desktop and opens Calamares in both legacy BIOS and UEFI cloud VMs. Installation and reboot from the virtual disk are still being verified. This is a private VM-only pre-release.
 
