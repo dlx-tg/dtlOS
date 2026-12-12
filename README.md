@@ -12,7 +12,7 @@ Use a new UEFI VM and a blank virtual disk. Leave Secure Boot off. The installer
 
 ## Downloads
 
-Release assets are not available in this repository yet.
+Download the verified ISO, SHA-256 checksum, and VMware guide from the [private RC6 pre-release](https://github.com/dlx-tg/dtlOS/releases/tag/v0.1-beta-rc6).
 
 ## Licensing
 
